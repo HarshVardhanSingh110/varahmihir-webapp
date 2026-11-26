@@ -1,0 +1,21 @@
+# Dependencies & build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Environment files (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw uploaded design/source images (optimized logo lives in public/)
+b95ea8178352705.Y3JvcCwzNDE2LDI2NzIsMTk0LDA.png
+Gemini_Generated_Image_d349jdd349jdd349.png
